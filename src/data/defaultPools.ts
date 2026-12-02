@@ -210,13 +210,12 @@ const ROSTER: RosterGroup[] = [
   },
   {
     group: 15, // 原名單第 12 組
-    title: '眠境',
+    title: '眠鏡RE：COLOR',
     color: '#ff8fc7',
     gradientTo: '#6a0040',
     members: [
       { key: 'ea81zod', name: '蔡炘洋' },
       { key: 'ftax7fw', name: '洪川育' },
-      { key: 'v7mrurw', name: '游翔喻' },
       { key: 's05qwgr', name: '郭維昕' },
       { key: 'qf5gfuq', name: '賴淨安' },
       { key: 'jqfc3uh', name: '李恩宇' },
